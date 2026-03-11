@@ -1,0 +1,12 @@
+Input Sentence: Students are preparing for their final examinations diligently.
+
+POS Tagging Result:
+
+Students : NNS
+are : VBP
+preparing : VBG
+for : IN
+their : PRP$
+final : JJ
+examinations : NNS
+diligently : RB
